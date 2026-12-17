@@ -110,6 +110,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Complete API documentation and examples
 
 ### Security
+
+- Bump vite to 8.4.3 (via lockfile refresh) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
 - OAuth 2.0 client credentials flow for secure authentication
 - Token caching with automatic refresh
 - Rate limiting to prevent API abuse
