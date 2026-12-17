@@ -1,3 +1,11 @@
+## [1.1.4](https://github.com/WYRE-AI/node-immybot/compare/v1.1.3...v1.1.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to a patched version (CVE-2026-140097) ([#81](https://github.com/WYRE-AI/node-immybot/issues/81)) ([626ecf8](https://github.com/WYRE-AI/node-immybot/commit/626ecf8332bc33fbf4864fc52ff5e58776d632bd))
+
+
 ## [1.1.3](https://github.com/WYRE-AI/node-immybot/compare/v1.1.2...v1.1.3) (2026-10-13)
 
 
